@@ -84,6 +84,3 @@ def test_state_is_a_detached_snapshot() -> None:
     snapshot = service.get_state()
     snapshot["available"]["A"] = 999  # type: ignore[index]
     assert service.get_state()["available"] == {"A": 5}
-
-def test_ci_demo_failure() -> None:
-    assert False
