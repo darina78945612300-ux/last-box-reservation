@@ -115,3 +115,8 @@ Workflow `.github/workflows/ci.yml` запускает тесты и Ruff при
 Эти ссылки нужно заменить реальными URL перед сдачей. В основной ветке также должен быть успешный запуск для сдаваемого коммита.
 
 CI workflow проверяет проект автоматически.
+
+## CI demonstration
+
+- Failed check: https://github.com/darina78945612300-ux/last-box-reservation/actions/runs/51993108894
+- Successful check after fix: https://github.com/darina78945612300-ux/last-box-reservation/actions/runs/51993611893
